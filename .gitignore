@@ -33,3 +33,6 @@ build/
 .vscode/
 
 src/main/resources/keys/
+
+# Docker bind-mount data
+/data/
