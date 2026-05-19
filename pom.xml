@@ -97,13 +97,6 @@
             <artifactId>spring-boot-starter-validation</artifactId>
         </dependency>
 
-        <!-- ===== UTILITIES ===== -->
-        <dependency>
-            <groupId>org.projectlombok</groupId>
-            <artifactId>lombok</artifactId>
-            <optional>true</optional>
-        </dependency>
-
         <!-- ===== OBSERVABILITY ===== -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
